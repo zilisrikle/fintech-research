@@ -1,0 +1,6 @@
+id,object,cadence,sources,trigger,action
+BR-01,TikTok Parcelado FIDC,monthly,SRC-004|SRC-006,月报新增或历史重报,按类别复核净资产与逾期指标
+BR-02,Pipo FIF,monthly,SRC-007|SRC-008|SRC-009,持仓明细发布或修订,分开计算配置比及目标基金份额占比
+BR-03,Pipo 与 TikTok,weekly,SRC-001|SRC-010,贷款人条款或登记变化,重审 BR-001 并查实际业务
+BR-04,Bettr 与 Ant SCD,weekly,SRC-002|SRC-010,合作方或牌照变化,区分资质与首笔业务
+BR-05,QI 与 99Pay,weekly,SRC-003|SRC-005,贷款人名单或新增融资披露,重查合作范围及是否实际提款

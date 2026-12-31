@@ -1,18 +1,32 @@
-# FinTech Research — 全球金融科技与新兴市场调研库
+# FinTech Research
 
-持续记录全球金融科技、跨境资本流动、支付与消费信贷基础设施，以及中国出海企业在重点新兴市场的产业与金融布局。
+**全球金融科技与新兴市场研究** · 跨境资本 · 平台出海 · 支付与消费信贷
 
-> 本仓库用于公开归档调研笔记、结构化数据、架构图与可发布专栏稿件。所有统计口径、限定条件与“待核实”边界均按原始资料严格保留，**不构成任何投资建议**。
+一家科技平台进入新市场后，谁负责获客，谁有权放款，谁最终承担信用风险？本项目从消费者合同、监管披露和基金报告出发，追踪中国企业在海外如何与本地金融机构合作，以及这些关系如何随时间变化。
 
----
+## 最新研究 · 巴西
 
-## 调研目录
+### [TikTok、Bettr 和 99Pay 为什么都指向 QI SCD？](reports/2026-brazil-china-fintech/README.md)
 
-| 期次 / 目录 | 专题 | 核心关注 | 主要产出 | 更新日期 |
-| :--- | :--- | :--- | :--- | :--- |
-| [`2026-brazil-china-fintech`](./reports/2026-brazil-china-fintech/README.md) | 巴西：中企全链路布局、字节消费金融闭环与 QI Tech 底座 | UNCTAD 2025 FDI、中资实体投资、蚂蚁/字节/滴滴与 QI SCD、FIDC/FIF 资金穿透、居民信贷风险 | [X 专栏文章](./reports/2026-brazil-china-fintech/x-article.md) · [完整调研档案](./reports/2026-brazil-china-fintech/research-notes.md) · [图表素材](./reports/2026-brazil-china-fintech/assets/) | 2026-12-31 |
+截至 2026 年 12 月 31 日，三份产品文件显示了三种不同的合作安排。TikTok 分期条款列明 QI SCD 提供信贷，Pipo 担任中介。Bettr 披露了与 QI 的代理关系。99Pay 则把 QI 列为多个可选贷款人之一。
 
----
+**仍待验证**　贷款发放后，哪些债权被转让给基金？要回答这个问题，还需核对转让凭证、同一估值日的基金净资产和持仓明细。
+
+[完整笔记](reports/2026-brazil-china-fintech/research-notes.md) · [逐项核查](reports/2026-brazil-china-fintech/sources.md) · [图表](reports/2026-brazil-china-fintech/assets/) · [X 专栏草稿](reports/2026-brazil-china-fintech/x-article.md)
+
+## 持续跟踪
+
+| 研究问题 | 查阅材料 |
+| --- | --- |
+| 谁是合同上的贷款人？ | [QI 法律主体档案](entities/financial-institutions/br-32402502000135.md) |
+| Pipo 会成为可选贷款人吗？ | [研究假设与验证条件](hypotheses/active/BR-001.md) |
+| 哪些变化值得重新评估？ | [五项观察清单](monitoring/watchlist.csv)，目前按计划人工复核，未启用定时任务 |
+
+## 研究方法与复用
+
+从[研究流程](methodology/research-framework.md)了解如何设定问题、核对原件、寻找反证和修订判断。读者可以用专题核查表里的来源编号，在[来源登记表](sources/registry.csv)定位原始文件或数据入口。
+
+研究者可复用[简报](templates/brief.md)、[国家研究卡](templates/country.md)和[决策备忘录](templates/report.md)。[AGENTS.md](AGENTS.md) 索引六个 AI 辅助工作流。运行 `python3 scripts/validate.py` 可检查来源编号、工作流和本地链接，事实核查仍需阅读原件。
 
 ## 新兴市场战略评估框架（主观研究视角）
 
@@ -38,24 +52,6 @@
 
 ---
 
-## 仓库结构
+## 引用与勘误
 
-```text
-fintech-research/
-├── README.md                                  # 调研库总索引与长期研究框架
-├── .gitignore
-└── reports/
-    └── 2026-brazil-china-fintech/             # 首期专题：巴西中企与消费金融深度拆解
-        ├── README.md                          # 专题导读与核心结论
-        ├── x-article.md                       # 可直接发布的 X Articles 专栏稿件
-        ├── research-notes.md                  # 全量表格文字化、Mermaid 架构图与口径核查
-        └── assets/                            # 11 张调研图表与原始视觉素材
-```
-
----
-
-## 口径与引用说明
-
-1. 涉及第三方报告或公开披露数据（如 UNCTAD《2026年世界投资报告》、CEBC 确认投资额口径、BNDES 官方公告、路透社及巴西金融行业媒体披露信息），均已在各专题 `research-notes.md` 中标明口径与限制。
-2. 凡属“签约不等于交割完成”“总估算不等于当年支出”“最终法人待核实”等边界，引用时请完整保留，避免过度解读。
-3. 欢迎通过 Issue 交流线索或勘误。
+引用请保留报告期、统计口径与核查状态。欢迎通过 [Issues](https://github.com/zilisrikle/fintech-research/issues) 提供原始链接、条款或页码以及建议修正的段落。本项目仅供研究交流，不构成投资建议。

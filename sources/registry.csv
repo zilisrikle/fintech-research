@@ -1,0 +1,24 @@
+id,kind,publisher,title,period_or_version,accessed,url
+SRC-001,primary,TikTok Shop,买家分期条款,生效 2026-09-15,2026-12-31,https://seller-br.tiktok.com/university/essay?default_language=pt-BR&knowledge_id=1845146929088272
+SRC-002,primary,Bettr,代理声明,页尾,2026-12-31,https://www.bettr.com/br/terms
+SRC-003,primary,99,个人贷款条款,第1.8条,2026-12-31,https://99app.com/legal/termos/termos-e-condicoes-emprestimo-pessoal-99pay/
+SRC-004,primary,Genial / FNet,TikTok Parcelado FIDC 季报,2026-Q3,2026-12-31,https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1369712#page=1
+SRC-005,primary,BNDES,QI Tech 融资获批,2026-12 公告,2026-12-31,https://agenciadenoticias.bndes.gov.br/noticia/BNDES-aprova-R%24-200-mi-para-QI-Tech-acelerar-e-expandir-infraestrutura-financeira-com-IA/
+SRC-006,dataset,CVM,FIDC 月报,滚动,2026-12-31,https://dados.cvm.gov.br/dataset/fidc-doc-inf_mensal
+SRC-007,dataset,CVM,CDA 持仓,滚动,2026-12-31,https://dados.cvm.gov.br/dataset/fi-doc-cda
+SRC-008,dataset,CVM,基金日报,滚动,2026-12-31,https://dados.cvm.gov.br/dataset/fi-doc-inf_diario
+SRC-009,dataset,CVM,基金和类别登记,滚动,2026-12-31,https://dados.cvm.gov.br/dataset/fi-cad
+SRC-010,dataset,BCB,机构名录,滚动,2026-12-31,https://dadosabertos.bcb.gov.br/dataset/relacao-de-instituicoes-em-funcionamento-no-pais
+SRC-011,primary,UNCTAD,World Investment Report,2026 版,2026-12-31,https://unctad.org/system/files/official-document/wir2026_en.pdf#page=22
+SRC-012,primary,CEBC / Migalhas,中企投资报告镜像,2025 年度,2026-12-31,https://www.migalhas.com.br/arquivos/2026/7/6C36AC8D6E0F6B_RelatorioCEBC.pdf#page=17
+SRC-013,primary,BCB,货币信贷统计,2026-11,2026-12-31,https://www.bcb.gov.br/content/estatisticas/hist_estatisticasmonetariascredito/202612_Texto_de_estatisticas_monetarias_e_de_credito.pdf#page=3
+SRC-014,primary,Cosan / CVM,Rumo 交易演示,2026-12,2026-12-31,https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1598416&numSequencia=1123122&numVersao=1#page=5
+SRC-015,primary,Equinox Gold,巴西金矿交割公告,2026-01,2026-12-31,https://www.equinoxgold.com/news/equinox-gold-completes-sale-of-brazil-operations-for-total-cash-consideration-of-us1-015-billionpays-down-more-than-us800-million-of-debt-with-net-debt-reduced-to-us150-million/
+SRC-016,primary,MME,输电项目开工许可,2026-06-08,2026-12-31,https://www.gov.br/mme/pt-br/assuntos/noticias/2023-2026/linha-graca-aranha2013silvania-fortalece-transmissao-de-energia-no-brasil
+SRC-017,primary,BYD,工厂累计产量,2026-12,2026-12-31,https://www.byd.com/br/o-brasil-acelera-pela-bahia-byd-chega-a-160-mil-carros-produzidos-e-10-mil-empregos-diretos-na-fabrica-de-camacari
+SRC-018,primary,Paraná,雷诺吉利投资计划,2026-09,2026-12-31,https://www.parana.pr.gov.br/aen/Noticia/Renault-Geely-anuncia-investimento-de-R-2-bilhoes-no-complexo-industrial-do-Parana
+SRC-019,primary,Ceará,数据中心项目估算,2025-12-03,2026-12-31,https://www.ce.gov.br/2025/12/03/com-r-200-bilhoes-de-investimento-data-center-do-tiktok-no-ceara-sera-o-maior-do-brasil/
+SRC-020,secondary,Reuters,Omnia 项目合作,2025-11,2026-12-31,https://www.reuters.com/business/energy/patria-backed-omnia-joins-9-billion-tiktok-data-center-project-brazil-2025-11-04/
+SRC-021,secondary,Exame,法院询问接网进展,2026-12-07,2026-12-31,https://exame.com/tecnologia/justica-cobra-data-para-ligar-a-rede-o-data-center-do-tiktok-no-ceara/
+SRC-022,primary,Huawei Cloud,巴西企业 AI 战略,2026-10-29,2026-12-31,https://www.huaweicloud.com/intl/en-us/news/20261031101737972.html
+SRC-023,secondary,Carteira Fundos,Pipo FIF 候选登记号,动态网页,2026-12-31,https://www.carteirafundos.com.br/fund/66312072000182
